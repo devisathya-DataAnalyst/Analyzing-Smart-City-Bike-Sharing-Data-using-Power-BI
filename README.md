@@ -61,11 +61,18 @@ The proposed model follows a star-schema approach:
 Relationships are designed to support filtering and analysis across stations, dates and city contracts.
 
 ## Dashboard Analysis and Data Model View:
+
+Data Model View:
 <img width="940" height="512" alt="image" src="https://github.com/user-attachments/assets/991df637-4e55-46bd-b82b-c18ebac61911" />
+
+
 Dashboard: page 1- Overview and Key Performance Indicators.
+
 <img width="940" height="528" alt="image" src="https://github.com/user-attachments/assets/df36afa4-a88c-442c-9322-9d9d04551a1b" />
 
+
 page 2 - Station Performance & Operational Insights.
+
 <img width="940" height="524" alt="image" src="https://github.com/user-attachments/assets/6e15b443-19d9-4e9d-bf68-3407336553be" />
 
 
